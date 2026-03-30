@@ -16,8 +16,8 @@ const Integrations = () => {
   return (
     <div className="flex flex-col !gap-5">
       <PageTitle
-        title="Integrations & apps"
-        subtitle="Connect all your apps directly from here. You need to connect these apps"
+        title="Интеграции и приложения"
+        subtitle="Добавьте интеграцию, чтобы автоматически создавать события в календаре и получать ссылки для встреч."
       />
 
       <ErrorAlert isError={isError} error={error} />

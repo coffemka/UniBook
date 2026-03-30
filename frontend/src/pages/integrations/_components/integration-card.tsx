@@ -35,12 +35,12 @@ interface ImageWrapperProps {
 
 const SUCCESS_MESSAGES: Record<any, string> = {
   [IntegrationAppEnum.GOOGLE_MEET_AND_CALENDAR]:
-    "Google Calendar connected successfully!",
+    "Google Calendar добавлен!",
 };
 
 const ERROR_MESSAGES: Record<any, string> = {
   [IntegrationAppEnum.GOOGLE_MEET_AND_CALENDAR]:
-    "Failed to connect Google Calendar. Please try again.",
+    "Не удалось подключить Google Calendar. Пожалуйста, попробуйте снова.",
 };
 
 const IntegrationCard = ({
@@ -100,7 +100,7 @@ const IntegrationCard = ({
               text-primary
                p-[8px_16px] rounded-full font-bold w-[180px]"
           >
-            Connected
+            Подключено
           </div>
         ) : (
           <Button
@@ -120,7 +120,7 @@ const IntegrationCard = ({
             {isLoading && selectedType === appType ? (
               <Loader size="sm" color="white" />
             ) : (
-              <span>{isDisabled ? "Not available" : "Connect"}</span>
+              <span>{isDisabled ? "Недоступно" : "Подключить"}</span>
             )}
           </Button>
         )}

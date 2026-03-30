@@ -22,7 +22,7 @@ const MeetingCard = (props: {
   // Format the date and time
   const startTime = parseISO(meeting.startTime);
   const endTime = parseISO(meeting.endTime);
-  const formattedDate = format(startTime, "EEEE, d MMMM yyyy"); // e.g., "Wednesday, 19 March 2025"
+  const formattedDate = format(startTime, "EEEE, d MMMM yyyy"); 
   const formattedTime = `${format(startTime, "h:mm a")} – ${format(
     endTime,
     "h:mm a"
@@ -114,7 +114,7 @@ const MeetingCard = (props: {
                   ) : (
                     <Fragment>
                       <Trash2Icon />
-                      <span>Cancel</span>
+                      <span>Отменить</span>
                     </Fragment>
                   )}
                 </Button>
@@ -150,7 +150,7 @@ const MeetingCard = (props: {
               </li>
               <li className="mb-4">
                 <h5 className="inline-block mb-1 font-bold text-sm leading-[14px] uppercase">
-                  Questions
+                  Вопросы и дополнительная информация
                 </h5>
                 <p className="font-normal text-[15px]">
                   {meeting.additionalInfo ? (
@@ -158,10 +158,9 @@ const MeetingCard = (props: {
                   ) : (
                     <Fragment>
                       <span className="block font-light text-sm mb-1 text-[rgba(26,26,26,0.61)]">
-                        Please share anything that will help prepare for our
-                        meeting.
+                        Введите описание встречи, чтобы гости могли предоставить дополнительную информацию.
                       </span>
-                      <span>Nothing</span>
+                      <span>...</span>
                     </Fragment>
                   )}
                 </p>

@@ -32,12 +32,12 @@ export type IntegrationTitleType =
 // Integration Descriptions
 export const IntegrationDescriptions: Record<IntegrationAppType, string> = {
   GOOGLE_MEET_AND_CALENDAR:
-    "Include Google Meet details in your Meetly events and sync with Google Calendar.",
+    "Подключите Google Calendar для автоматического создания событий и Google Meet для видеоконференций в ваших встречах.",
   ZOOM_MEETING: "Include Zoom details in your Meetly events.",
   MICROSOFT_TEAMS:
-    "Microsoft Teams integration for video conferencing and collaboration.",
+    "Подключите Microsoft Teams для автоматического создания событий и видеоконференций в ваших встречах.",
   OUTLOOK_CALENDAR:
-    "Outlook Calendar integration for scheduling and reminders.",
+    "Подключите Outlook Calendar для автоматического создания событий в ваших встречах.",
 };
 
 export enum VideoConferencingPlatform {

@@ -22,9 +22,9 @@ import { Loader } from "@/components/loader";
 
 // Define the form schema using Zod
 const signUpSchema = z.object({
-  name: z.string().min(1, "Name is required"),
-  email: z.string().email("Invalid email address."),
-  password: z.string().min(6, "Password must be at least 6 characters."),
+  name: z.string().min(1, "Заполните имя"),
+  email: z.string().email("Неверный email"),
+  password: z.string().min(6, "Пароль должен содержать не менее 6 символов"),
 });
 
 type SignUpFormValues = z.infer<typeof signUpSchema>;
@@ -84,7 +84,7 @@ export function SignUpForm({
               <span className="sr-only">Meetly</span>
             </Link>
             <h2 className="text-xl font-bold text-[#0a2540]">
-              Sign up with Meetly for free
+              Зарегистрируйтесь и начните планировать встречи без усилий
             </h2>
           </div>
 
@@ -102,13 +102,13 @@ export function SignUpForm({
                 render={({ field }) => (
                   <FormItem>
                     <Label className="font-semibold !text-sm">
-                      Enter your email to get started
+                      Введите ваш email
                     </Label>
                     <FormControl>
                       <Input
                         {...field}
                         type="email"
-                        placeholder="subcribeto@techwithemma.com"
+                        placeholder="email"
                       />
                     </FormControl>
                     <FormMessage />
@@ -125,7 +125,7 @@ export function SignUpForm({
                       Enter your full name
                     </Label>
                     <FormControl>
-                      <Input {...field} type="text" placeholder="John Doe" />
+                      <Input {...field} type="text" placeholder="Иван Иванов" />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -138,7 +138,7 @@ export function SignUpForm({
                 render={({ field }) => (
                   <FormItem>
                     <Label className="font-semibold !text-sm">
-                      Choose a password with at least 6 characters
+                      Введите пароль не менее 6 символов
                     </Label>
                     <FormControl>
                       <Input
@@ -160,12 +160,12 @@ export function SignUpForm({
             </div>
 
             <div className="text-center text-sm">
-              Already have an account?{" "}
+              Уже есть аккаунт?{" "}
               <Link
                 to={AUTH_ROUTES.SIGN_IN}
                 className="underline underline-offset-4 text-primary"
               >
-                Sign in
+                Войти
               </Link>
             </div>
           </div>
@@ -173,8 +173,8 @@ export function SignUpForm({
       </Form>
 
       <div className="text-balance text-center text-xs text-muted-foreground [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-primary">
-        By clicking continue, you agree to our <a href="#">Terms of Service</a>{" "}
-        and <a href="#">Privacy Policy</a>.
+        Нажимая "Продолжить", вы соглашаетесь с нашими <a href="#">Условиями использования</a>{" "}
+        и <a href="#">Политикой конфиденциальности</a>.
       </div>
     </div>
   );

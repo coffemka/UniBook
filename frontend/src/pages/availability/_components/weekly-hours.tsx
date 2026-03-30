@@ -55,15 +55,14 @@ const WeeklyHoursRow = ({
       data.days.forEach((item, index) => {
         if (item.isAvailable && item.startTime && item.endTime) {
           if (item.endTime <= item.startTime) {
-            // Add error to both startTime and endTime fields
             ctx.addIssue({
               code: z.ZodIssueCode.custom,
-              message: "End time must be greater than start time",
+              message: "Время окончания должно быть больше времени начала",
               path: ["availability", index, "startTime"],
             });
             ctx.addIssue({
               code: z.ZodIssueCode.custom,
-              message: "End time must be greater than start time",
+              message: "Время окончания должно быть больше времени начала",
               path: ["availability", index, "endTime"],
             });
           }
@@ -94,11 +93,11 @@ const WeeklyHoursRow = ({
 
     mutate(values, {
       onSuccess: (response) => {
-        toast.success(response.message || "Availability updated successfully");
+        toast.success(response.message || "Расписание успешно обновлено");
       },
       onError: (error) => {
         console.log(error);
-        toast.error(error.message || "Failed to update availability");
+        toast.error(error.message || "Ошибка при обновлении расписания");
       },
     });
   };
@@ -192,7 +191,7 @@ const WeeklyHoursRow = ({
 
         <div className="w-full pt-4">
           <Button disabled={isPending} type="submit" className=" !px-10">
-            {isPending ? <Loader color="white" /> : "Save changes"}
+            {isPending ? <Loader color="white" /> : "Сохранить"}
           </Button>
         </div>
       </form>

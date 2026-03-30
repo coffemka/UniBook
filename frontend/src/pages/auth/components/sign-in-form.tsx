@@ -22,8 +22,8 @@ import { toast } from "sonner";
 import { Loader } from "@/components/loader";
 
 const signInSchema = z.object({
-  email: z.string().email("Please enter a valid email address."),
-  password: z.string().min(1, "Password is required"),
+  email: z.string().email("Введите email"),
+  password: z.string().min(1, "Необходим пароль"),
 });
 
 type SignInFormValues = z.infer<typeof signInSchema>;
@@ -118,7 +118,7 @@ export function SignInForm({
                       <Input
                         {...field}
                         type="email"
-                        placeholder="subcribeto@techwithemma.com"
+                        placeholder="email"
                       />
                     </FormControl>
                     <FormMessage />
@@ -166,12 +166,12 @@ export function SignInForm({
                     fill="currentColor"
                   />
                 </svg>
-                Continue with Google
+                Войти через Google
               </Button>
             </div>
 
             <div className="text-center text-sm">
-              Don&apos;t have an account?{" "}
+              Нет аккаунта?{" "}
               <Link
                 to={AUTH_ROUTES.SIGN_UP}
                 className="underline underline-offset-4 text-primary"
@@ -184,8 +184,8 @@ export function SignInForm({
       </Form>
 
       <div className="text-balance text-center text-xs text-muted-foreground [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-primary">
-        By clicking continue, you agree to our <a href="#">Terms of Service</a>{" "}
-        and <a href="#">Privacy Policy</a>.
+        Нажимая "Продолжить", вы соглашаетесь с нашими <a href="#">Условиями использования</a>{" "}
+        и <a href="#">Политикой конфиденциальности</a>.
       </div>
     </div>
   );

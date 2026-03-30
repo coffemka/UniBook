@@ -18,7 +18,7 @@ const TabHeader = () => {
               className="p-[7px_0_14px] cursor-pointer text-[#0a2540]"
               onClick={() => setPeriod(PeriodEnum.UPCOMING)}
             >
-              Upcoming
+              Предстоящие
             </button>
           </li>
           <li
@@ -32,7 +32,7 @@ const TabHeader = () => {
               className="p-[7px_0_14px] cursor-pointer text-[#0a2540]"
               onClick={() => setPeriod(PeriodEnum.PAST)}
             >
-              Past
+              Прошедшие
             </button>
           </li>
           <li
@@ -46,7 +46,7 @@ const TabHeader = () => {
               className="p-[7px_0_14px] cursor-pointer text-[#0a2540]"
               onClick={() => setPeriod(PeriodEnum.CANCELLED)}
             >
-              Cancelled
+              Отмененные
             </button>
           </li>
         </ul>

@@ -29,7 +29,7 @@ const EventListSection = (props: { events: EventType[]; username: string }) => {
           toast.success(`${response.message}`);
         },
         onError: () => {
-          toast.success("Failed to switch event");
+          toast.success("Ошибка при изменении видимости события");
         },
       }
     );

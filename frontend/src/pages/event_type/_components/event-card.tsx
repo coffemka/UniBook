@@ -91,7 +91,7 @@ const EventCard: FC<PropsType> = ({
                 isPrivate && "pointer-events-none opacity-60"
               )}
             >
-              View booking page
+              Просмотреть страницу события
             </Link>
           </div>
         </CardContent>
@@ -108,7 +108,7 @@ const EventCard: FC<PropsType> = ({
             onClick={handleCopyLink}
           >
             <CopyIcon className="w-4 h-4" />
-            <span>{isCopied ? "Copied!" : "Copy link"}</span>
+            <span>{isCopied ? "Скопировано!" : "Cкопировать ссылку"}</span>
           </Button>
 
           <Button

@@ -18,7 +18,7 @@ const EventType = () => {
 
   return (
     <div className="flex flex-col !gap-8">
-      <PageTitle title="Event types" />
+      <PageTitle title="Типы событий" />
 
       <ErrorAlert isError={isError} error={error} />
 

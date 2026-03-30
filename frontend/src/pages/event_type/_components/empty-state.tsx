@@ -13,10 +13,10 @@ const EmptyState = () => {
         className="w-[100px] h-[100px] mb-3"
       />
       <h3 className="text-xl mb-[3px] font-semibold">
-        Create scheduling links with event types
+        Создайте свой первый тип события
       </h3>
       <p className="font-light">
-        Create event for schedule meetings like customer calls, and more.
+        Создайте тип события для планирования встреч, таких как консультации и другие
       </p>
 
       <div className="mt-5">

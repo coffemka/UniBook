@@ -36,24 +36,24 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
 
   const items: ItemType[] = [
     {
-      title: "Event types",
+      title: "Типы событий",
       url: PROTECTED_ROUTES.EVENT_TYPES,
       icon: LinkIcon,
     },
     {
-      title: "Meetings",
+      title: "Встречи",
       url: PROTECTED_ROUTES.MEETINGS,
       icon: CalendarRange,
     },
     {
-      title: "Integrations & apps",
+      title: "Интеграции и приложения",
       url: PROTECTED_ROUTES.INTEGRATIONS,
       icon: LayoutGrid,
       separator: true,
     },
 
     {
-      title: "Availability",
+      title: "Доступные слоты",
       url: PROTECTED_ROUTES.AVAILBILITIY,
       icon: ClockIcon,
     },

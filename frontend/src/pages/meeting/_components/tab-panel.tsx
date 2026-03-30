@@ -34,7 +34,7 @@ const TabPanel: FC<PropsType> = ({ period, meetings, isFetching }) => {
       },
       onError: () => {
         setPendingMeetingId(null);
-        toast.success("Failed to cancel meeting");
+        toast.success("Ошибка при отмене встречи");
       },
     });
   };

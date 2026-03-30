@@ -48,11 +48,11 @@ const NewEventDialog = (props: { btnVariant?: string }) => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
 
   const eventSchema = z.object({
-    title: z.string().min(1, "Event name is required"),
+    title: z.string().min(1, "Название события обязательно"),
     duration: z
       .number()
-      .int({ message: "Duration must be a number" })
-      .min(1, "Duration is required"),
+      .int({ message: "Продолжительность должна быть числом" })
+      .min(1, "Продолжительность обязательна и должна быть больше 0"),
     description: z.string().optional(),
     locationType: z
       .enum([
@@ -92,7 +92,7 @@ const NewEventDialog = (props: { btnVariant?: string }) => {
 
         if (!isConnected) {
           setError(
-            `Google Meet is not connected. <a href=${PROTECTED_ROUTES.INTEGRATIONS} target="_blank" class='underline text-primary'>Visit the integration page</a> to connect your account.`
+            `Google Meet не подключен <a href=${PROTECTED_ROUTES.INTEGRATIONS} target="_blank" class='underline text-primary'>Перейдите на страницу интеграции</a> чтобы подключить ваш аккаунт.`
           );
           return;
         }
@@ -102,7 +102,7 @@ const NewEventDialog = (props: { btnVariant?: string }) => {
         form.trigger("locationType");
       } catch (error) {
         console.log(error);
-        setError("Failed to check Google Meet integration status.");
+        setError("Ошибка при проверке интеграции с Google Meet");
       } finally {
         setIsChecking(false);
       }
@@ -129,10 +129,10 @@ const NewEventDialog = (props: { btnVariant?: string }) => {
           setIsOpen(false);
           setAppConnected(false);
           form.reset();
-          toast.success("Event created successfully");
+          toast.success("Событие создано успешно");
         },
         onError: () => {
-          toast.success("Failed to create event");
+          toast.success("Ошибка при создании события");
         },
       }
     );
@@ -150,14 +150,14 @@ const NewEventDialog = (props: { btnVariant?: string }) => {
           )}
         >
           <PlusIcon className="w-4 h-4" />
-          <span>New Event Type</span>
+          <span>Новый тип события</span>
         </Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-[500px] !px-0 pb-0">
         <DialogHeader className="px-6">
-          <DialogTitle className="text-xl">Add a new event type</DialogTitle>
+          <DialogTitle className="text-xl">Новый тип события</DialogTitle>
           <DialogDescription>
-            Create a new event type for people to book times with.
+            Создайте новый тип события, указав его название, описание, продолжительность и выбрав платформу для видеоконференций. Это позволит легко организовывать встречи с помощью выбранной платформы.
           </DialogDescription>
         </DialogHeader>
         <Form {...form}>

@@ -37,8 +37,7 @@ const UserEventsPage = () => {
                   {user?.name}
                 </h1>
                 <p className="px-5 text-sm font-light text-[rgba(26,26,26,0.61)]">
-                  Welcome to my scheduling page. Please follow the instructions
-                  to add an event to my calendar.
+                  Добро пожаловать на мою страницу планирования. Пожалуйста, следуйте инструкциям, чтобы добавить событие в календарь.
                 </p>
               </div>
 
@@ -58,7 +57,7 @@ const UserEventsPage = () => {
                       <p className="text-sm capitalize text-gray-600 line-clamp-2 min-h-5">
                         {event.description
                           ? event.description
-                          : "No description available"}
+                          : "Описание недоступно"}
                       </p>
                       <p
                         className="inline-flex items-center mt-3 text-sm bg-[#d2e1f9] 
